@@ -1,5 +1,6 @@
 import { Twitter, Linkedin, Mail, ArrowUpRight } from 'lucide-react'
 import Logo from '../ui/Logo.jsx'
+import { CALENDLY_URL } from '../../lib/site.js'
 
 const navigate = [
   { label: 'Services', href: '#services' },
@@ -20,7 +21,7 @@ export default function Footer() {
               <span className="display text-[15px] font-semibold tracking-tight">Swiftline</span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-white/55">
-              We build AI systems that save time, increase revenue, and remove repetitive work for ambitious operators.
+              AI systems that save time, increase revenue, and remove repetitive work.
             </p>
             <div className="mt-5 flex items-center gap-2">
               <Social href="#" icon={Twitter} label="Twitter" />
@@ -55,10 +56,12 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="#cta"
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-white/65 transition-colors hover:text-white"
                 >
-                  Book a strategy call
+                  Book a call
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               </li>

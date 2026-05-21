@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#06060A"/>
+      <stop offset="100%" stop-color="#0F0F1A"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="grad-text" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Logo + wordmark row -->
+  <g transform="translate(80, 80)">
+    <rect width="72" height="72" rx="16" fill="url(#badge)"/>
+    <path d="M40 14 L18 46 H32 L28 66 L52 30 H36 Z" fill="white" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="96" y="50" fill="white" font-family="Space Grotesk, Inter, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.5">Swiftline</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="80" y="340" fill="url(#grad-text)" font-family="Space Grotesk, Inter, sans-serif" font-size="92" font-weight="600" letter-spacing="-2">Automate your business</text>
+  <text x="80" y="440" fill="white" font-family="Space Grotesk, Inter, sans-serif" font-size="92" font-weight="600" letter-spacing="-2">with AI.</text>
+
+  <!-- Subline -->
+  <text x="80" y="510" fill="rgba(255,255,255,0.65)" font-family="Inter, sans-serif" font-size="28" font-weight="400">AI voice agents, chatbots, CRM and workflow automation.</text>
+
+  <!-- Footer URL -->
+  <text x="80" y="580" fill="rgba(255,255,255,0.4)" font-family="JetBrains Mono, monospace" font-size="22" letter-spacing="2">GETSWIFTLINE.COM</text>
+</svg>

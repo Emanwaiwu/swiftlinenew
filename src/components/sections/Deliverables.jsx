@@ -6,33 +6,33 @@ import { fadeUp, viewport } from '../../lib/motion.js'
 const items = [
   {
     icon: FileSearch,
-    title: 'Discovery & operations audit',
-    desc: 'We map every manual process in your business and score each one by time cost, error rate, and revenue impact.',
+    title: 'Operations audit',
+    desc: 'Every manual process mapped and scored by time cost and revenue impact.',
   },
   {
     icon: Map,
-    title: 'Custom automation blueprint',
-    desc: 'A written plan of the exact systems we&rsquo;ll build, the tools they&rsquo;ll touch, and what each one is worth to you.',
+    title: 'Automation blueprint',
+    desc: 'A written plan of what gets built, what it touches, and what it&rsquo;s worth.',
   },
   {
     icon: Cpu,
-    title: 'Deployed AI agents & workflows',
-    desc: 'Production grade automations built and integrated into your existing stack. Voice agents, chatbots, CRM logic, the works.',
+    title: 'Deployed AI systems',
+    desc: 'Voice agents, chatbots, CRM logic. Production grade, plugged into your stack.',
   },
   {
     icon: GraduationCap,
-    title: 'Team training & documentation',
-    desc: 'Your team gets loom walkthroughs, an internal SOP doc, and direct access to us. No black boxes.',
+    title: 'Training & docs',
+    desc: 'Loom walkthroughs and a clear SOP for every system. No black boxes.',
   },
   {
     icon: LineChart,
-    title: '30 day optimization window',
-    desc: 'Once live, we monitor, tune, and patch every workflow for 30 days based on real usage data.',
+    title: '30 day optimization',
+    desc: 'Once live, we monitor and tune every workflow based on real data.',
   },
   {
     icon: ShieldCheck,
     title: 'Ongoing monitoring',
-    desc: 'Optional retainer to watch your systems, fix anything that breaks, and expand automation as your business grows.',
+    desc: 'Optional retainer to watch systems, fix issues, and keep expanding automation.',
   },
 ]
 
@@ -42,13 +42,8 @@ export default function Deliverables() {
       <div className="container-x">
         <SectionHeading
           eyebrow="What you get"
-          title={
-            <>
-              Everything you need to go from{' '}
-              <span className="grad-text-purple">manual to automated.</span>
-            </>
-          }
-          description="A clear, transparent scope. You know exactly what we&rsquo;re building, what it does, and what it&rsquo;s worth before we write a single line of code."
+          title={<>From manual to <span className="grad-text-purple">fully automated.</span></>}
+          description="Clear scope. You know exactly what gets built and what it&rsquo;s worth, before any work starts."
         />
 
         <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">

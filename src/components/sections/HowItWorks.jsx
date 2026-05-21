@@ -7,19 +7,19 @@ const steps = [
   {
     icon: Search,
     title: 'Audit & Strategy',
-    desc: 'We map your operations, identify the bottlenecks costing you time and revenue, then design a tailored AI automation roadmap.',
+    desc: 'We map your ops, find the bottlenecks costing you time and revenue, and design a tailored AI roadmap.',
     duration: 'Week 1',
   },
   {
     icon: Hammer,
     title: 'Build & Automate',
-    desc: 'Our engineers build and integrate AI agents, workflows, and data pipelines directly into your existing stack. No rip and replace.',
+    desc: 'AI agents, workflows, and data pipelines built and plugged into your existing stack. No rip and replace.',
     duration: 'Week 2 to 3',
   },
   {
     icon: TrendingUp,
     title: 'Scale & Optimize',
-    desc: 'We monitor every workflow, tune the models, and continuously expand automation across your business as it grows.',
+    desc: 'We monitor, tune, and keep expanding automation as your business grows.',
     duration: 'Ongoing',
   },
 ]
@@ -40,21 +40,21 @@ export default function HowItWorks() {
         <SectionHeading
           eyebrow="How it works"
           title={<>From idea to deployed in <span className="grad-text-purple">4 weeks.</span></>}
-          description="A repeatable, transparent process. You always know what we&rsquo;re building, why, and what it&rsquo;s worth to your bottom line."
+          description="Transparent process. You always know what&rsquo;s being built and why."
         />
 
         <div className="relative mt-16">
-          {/* Connecting line (desktop) */}
+          {/* Connecting line (desktop) — sits behind cards */}
           <div
             aria-hidden
-            className="pointer-events-none absolute left-0 right-0 top-[58px] hidden h-px md:block"
+            className="pointer-events-none absolute left-0 right-0 top-[58px] z-0 hidden h-px md:block"
             style={{
               background:
                 'linear-gradient(90deg, transparent, rgba(139,92,246,0.45) 20%, rgba(59,130,246,0.45) 50%, rgba(34,211,238,0.45) 80%, transparent)',
             }}
           />
 
-          <ol className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <ol className="relative z-10 grid grid-cols-1 gap-6 md:grid-cols-3">
             {steps.map((s, i) => (
               <motion.li
                 key={s.title}
@@ -65,7 +65,10 @@ export default function HowItWorks() {
                 viewport={viewport}
                 className="relative"
               >
-                <div className="ring-grad relative h-full rounded-2xl glass p-6">
+                <div
+                  className="ring-grad relative h-full rounded-2xl glass p-6"
+                  style={{ backgroundColor: 'rgba(15, 15, 26, 0.92)' }}
+                >
                   <div className="flex items-center justify-between">
                     <div className="relative inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-accent-violet to-accent-blue shadow-glow">
                       <s.icon className="h-5 w-5 text-white" />

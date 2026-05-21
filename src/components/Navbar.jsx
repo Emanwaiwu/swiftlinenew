@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Menu, X, ArrowRight } from 'lucide-react'
 import Logo from './ui/Logo.jsx'
+import { CALENDLY_URL } from '../lib/site.js'
 
 const links = [
   { label: 'Services', href: '#services' },
@@ -57,7 +58,12 @@ export default function Navbar() {
           </nav>
 
           <div className="flex items-center gap-2">
-            <a href="#cta" className="btn-primary hidden sm:inline-flex">
+            <a
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary hidden sm:inline-flex"
+            >
               Book a call
               <ArrowRight className="h-4 w-4" />
             </a>
@@ -92,7 +98,13 @@ export default function Navbar() {
                     {l.label}
                   </a>
                 ))}
-                <a href="#cta" onClick={() => setOpen(false)} className="btn-primary mt-2 justify-center">
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setOpen(false)}
+                  className="btn-primary mt-2 justify-center"
+                >
                   Book a call
                   <ArrowRight className="h-4 w-4" />
                 </a>

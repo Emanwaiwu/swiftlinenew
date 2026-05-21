@@ -3,6 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 import { services } from '../../data/services.js'
 import SectionHeading from '../ui/SectionHeading.jsx'
 import { fadeUp, viewport } from '../../lib/motion.js'
+import { CALENDLY_URL } from '../../lib/site.js'
 
 export default function Services() {
   return (
@@ -16,7 +17,7 @@ export default function Services() {
               <span className="grad-text-purple">running on AI.</span>
             </>
           }
-          description="From the first cold touch to the last support ticket, we build the AI systems that quietly do the work for you, around the clock."
+          description="From the first cold touch to the last support ticket. AI that quietly does the work, around the clock."
         />
 
         <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -75,7 +76,9 @@ export default function Services() {
             initial="hidden"
             whileInView="show"
             viewport={viewport}
-            href="#cta"
+            href={CALENDLY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl p-6 text-left"
             style={{
               background:
@@ -86,7 +89,7 @@ export default function Services() {
             <div>
               <p className="font-mono text-[10px] uppercase tracking-wider text-white/55">Not sure where to start?</p>
               <h3 className="display mt-6 text-2xl font-semibold leading-tight text-white">
-                We&apos;ll map the highest ROI automation for your business, free.
+                We&apos;ll map the highest ROI automation for your business, for free.
               </h3>
             </div>
             <div className="mt-8 inline-flex items-center gap-1.5 text-sm font-medium text-white">

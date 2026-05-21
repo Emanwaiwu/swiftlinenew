@@ -6,28 +6,28 @@ import { fadeUp, viewport } from '../../lib/motion.js'
 
 const faqs = [
   {
-    q: 'How fast can you get a system live?',
-    a: 'Most builds go from discovery to deployed in 2 to 4 weeks. Smaller automations can ship in days. We give you a fixed timeline before any work begins, so you always know what you&rsquo;re paying for and when it lands.',
+    q: 'How fast can you ship?',
+    a: 'Most builds go from discovery to deployed in 2 to 4 weeks. Smaller automations ship in days. You get a fixed timeline before any work starts.',
   },
   {
     q: 'Do I need any technical knowledge?',
-    a: 'No. We handle every part of the build, from architecture to deployment to documentation. You get a working system, a walkthrough, and a contact line if anything ever needs adjusting.',
+    a: 'No. The build, deployment, and documentation are all handled for you. You get a working system, a walkthrough, and a contact line.',
   },
   {
     q: 'What tools do you integrate with?',
-    a: 'Pretty much anything with an API. We commonly build on OpenAI, Anthropic, Make, n8n, Zapier, HubSpot, Twilio, Slack, Notion, and most major CRMs and calendars. If your stack is more custom, we engineer around it.',
+    a: 'Anything with an API. Common picks: OpenAI, Anthropic, Make, n8n, Zapier, HubSpot, Twilio, Slack, Notion. Custom stacks welcome.',
   },
   {
     q: 'What if it doesn&rsquo;t work for my business?',
-    a: 'We start every engagement with a paid pilot scoped to one high impact workflow. If it doesn&rsquo;t produce measurable ROI in the first 30 days, you keep what we built and we part ways. No long contracts, no lock in.',
+    a: 'Every engagement starts with a paid pilot on one high impact workflow. If it doesn&rsquo;t produce measurable ROI in 30 days, you keep what was built and we part ways.',
   },
   {
-    q: 'How much does this cost?',
-    a: 'It depends entirely on the scope. A single workflow looks different from a full ops overhaul. The free 30 minute strategy call is where we map your priorities and quote you a real number. No surprise pricing.',
+    q: 'How much does it cost?',
+    a: 'Depends on scope. One workflow is different from a full ops overhaul. The free strategy call ends with a real quote. No surprise pricing.',
   },
   {
-    q: 'Do you offer ongoing support?',
-    a: 'Yes. After deployment, we offer an optional retainer to monitor your systems, fix anything that breaks, and keep expanding automation as your business grows. Most clients keep us on past the first build.',
+    q: 'Is there ongoing support?',
+    a: 'Yes. Optional retainer after launch to monitor systems, fix anything that breaks, and keep expanding automation.',
   },
 ]
 
@@ -41,10 +41,10 @@ export default function FAQ() {
           eyebrow="FAQ"
           title={
             <>
-              The questions everyone <span className="grad-text-purple">asks first.</span>
+              Questions everyone <span className="grad-text-purple">asks first.</span>
             </>
           }
-          description="If you&rsquo;ve got something else on your mind, the strategy call is the fastest way to get a real answer."
+          description="Have something else in mind? The strategy call is the fastest way to a real answer."
         />
 
         <div className="mx-auto mt-14 max-w-3xl">

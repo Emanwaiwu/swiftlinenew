@@ -8,7 +8,7 @@ export default function GlowOrb({ className = '', color = 'violet', size = 420, 
   return (
     <div
       aria-hidden
-      className={`pointer-events-none absolute rounded-full blur-3xl animate-pulse-glow ${className}`}
+      className={`pointer-events-none absolute rounded-full blur-3xl ${className}`}
       style={{
         width: size,
         height: size,

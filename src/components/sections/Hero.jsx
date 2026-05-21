@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Sparkles, Play } from 'lucide-react'
 import { fadeUp, stagger } from '../../lib/motion.js'
+import { CALENDLY_URL } from '../../lib/site.js'
 import GlowOrb from '../ui/GlowOrb.jsx'
 import DashboardMockup from '../ui/DashboardMockup.jsx'
 
@@ -8,10 +9,9 @@ export default function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden pt-36 sm:pt-40 lg:pt-48">
       {/* Background layers */}
-      <div aria-hidden className="absolute inset-0 -z-10 grid-bg animate-grid-move opacity-60" />
-      <GlowOrb className="left-[-160px] top-[-80px]" color="violet" size={520} opacity={0.55} />
-      <GlowOrb className="right-[-160px] top-[40px]" color="blue" size={480} opacity={0.4} />
-      <GlowOrb className="left-1/2 top-[420px] -translate-x-1/2" color="cyan" size={520} opacity={0.18} />
+      <div aria-hidden className="absolute inset-0 -z-10 grid-bg opacity-50" />
+      <GlowOrb className="left-[-160px] top-[-80px]" color="violet" size={420} opacity={0.45} />
+      <GlowOrb className="right-[-160px] top-[40px]" color="blue" size={380} opacity={0.32} />
 
       <div className="container-x">
         <motion.div
@@ -28,11 +28,11 @@ export default function Hero() {
           <motion.h1
             variants={fadeUp}
             custom={1}
-            className="display mt-6 text-balance text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl md:text-7xl"
+            className="display mt-6 text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl md:text-7xl"
           >
-            <span className="grad-text">Automate your business</span>
+            <span className="grad-text">Automate your</span>
             <br />
-            <span className="text-white">with AI.</span>
+            <span className="text-white">business with AI.</span>
           </motion.h1>
 
           <motion.p
@@ -40,12 +40,12 @@ export default function Hero() {
             custom={2}
             className="text-balance mt-6 max-w-xl text-base leading-relaxed text-white/65 sm:text-lg"
           >
-            AI systems that save you time, book more meetings, and run the work you&rsquo;re tired of doing.
+            We build AI systems that save time, book more meetings, and handle the work you shouldn&rsquo;t be doing manually.
           </motion.p>
 
           <motion.div variants={fadeUp} custom={3} className="mt-9 flex flex-wrap items-center justify-center gap-3">
-            <a href="#cta" className="btn-primary">
-              Book a strategy call
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              Book a call
               <ArrowRight className="h-4 w-4" />
             </a>
             <a href="#process" className="btn-ghost">

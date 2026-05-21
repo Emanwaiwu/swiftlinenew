@@ -22,11 +22,6 @@ export default function App() {
             'radial-gradient(ellipse 60% 50% at 50% 0%, rgba(139,92,246,0.22), transparent 60%), radial-gradient(ellipse 30% 30% at 80% 10%, rgba(34,211,238,0.10), transparent 60%)',
         }}
       />
-      <div
-        aria-hidden
-        className="pointer-events-none fixed inset-0 -z-10 opacity-[0.05] mix-blend-overlay bg-noise"
-      />
-
       <Navbar />
       <main>
         <Hero />

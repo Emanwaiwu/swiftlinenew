@@ -1,18 +1,19 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Calendar, CheckCircle2 } from 'lucide-react'
 import { fadeUp, viewport } from '../../lib/motion.js'
+import { CALENDLY_URL } from '../../lib/site.js'
 import GlowOrb from '../ui/GlowOrb.jsx'
 
 const bullets = [
-  '30-min strategy call with a senior engineer',
-  'Tailored AI roadmap for your business',
-  'No pressure, no cost, even if we don’t work together',
+  '30 minute call. No pitch.',
+  'A custom AI roadmap for your business.',
+  'Free. Even if we don’t work together.',
 ]
 
 export default function FinalCTA() {
   return (
     <section id="cta" className="relative py-28 sm:py-36">
-      <GlowOrb className="left-1/2 top-0 -translate-x-1/2" color="violet" size={700} opacity={0.35} />
+      <GlowOrb className="left-1/2 top-0 -translate-x-1/2" color="violet" size={520} opacity={0.28} />
       <div className="container-x">
         <motion.div
           variants={fadeUp}
@@ -26,33 +27,33 @@ export default function FinalCTA() {
             border: '1px solid rgba(255,255,255,0.08)',
           }}
         >
-          {/* Inner grid */}
           <div aria-hidden className="pointer-events-none absolute inset-0 grid-bg opacity-40" />
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 bg-noise mix-blend-overlay opacity-[0.06]"
-          />
 
           <div className="relative">
             <span className="chip">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_10px_2px_rgba(52,211,153,0.6)]" />
-              Now accepting Q3 partnerships
+              Now booking strategy calls
             </span>
             <h2 className="display mx-auto mt-6 max-w-3xl text-balance text-4xl font-semibold leading-[1.05] sm:text-5xl md:text-6xl">
-              <span className="grad-text">Stop running your business on manual labor.</span>
+              <span className="grad-text">Stop running on manual labor.</span>
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-balance text-base leading-relaxed text-white/65 sm:text-lg">
-              Book a free strategy call. We&rsquo;ll show you exactly where AI can save you time and unlock revenue, in 30 minutes or less.
+              Book a free call. We&rsquo;ll show you where AI fits your business in 30 minutes.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <a href="#cta" className="btn-primary">
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
                 <Calendar className="h-4 w-4" />
-                Book your strategy call
+                Book your call
                 <ArrowRight className="h-4 w-4" />
               </a>
               <a href="#services" className="btn-ghost">
-                Explore services
+                See services
               </a>
             </div>
 

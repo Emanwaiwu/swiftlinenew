@@ -1,13 +1,20 @@
 import { motion } from 'framer-motion'
-import { Cpu, Compass, ShieldCheck, Rocket } from 'lucide-react'
+import { Zap, Compass, ShieldCheck, Rocket } from 'lucide-react'
 import SectionHeading from '../ui/SectionHeading.jsx'
 import { fadeUp, viewport } from '../../lib/motion.js'
 
 const pillars = [
-  { icon: Cpu, label: 'Engineering-led', desc: 'Senior builders, not no-code tinkerers.' },
-  { icon: Compass, label: 'Operator-minded', desc: 'We think in pipelines, conversion, and margin.' },
-  { icon: ShieldCheck, label: 'Production-grade', desc: 'Observability, fallbacks, and audit trails baked in.' },
-  { icon: Rocket, label: 'Speed > polish', desc: 'Shipped in weeks. Iterated on real signal.' },
+  { icon: Zap, label: 'Built fast', desc: 'Live in weeks, not months.' },
+  { icon: Compass, label: 'Built for ROI', desc: 'Every system is tied to a metric.' },
+  { icon: ShieldCheck, label: 'Built to last', desc: 'Production grade. No duct tape.' },
+  { icon: Rocket, label: 'Built to scale', desc: 'Grows with your business.' },
+]
+
+const workflow = [
+  { label: 'New lead arrives' },
+  { label: 'Auto enriched and scored' },
+  { label: 'Personal follow up sent' },
+  { label: 'Meeting booked on calendar' },
 ]
 
 export default function About() {
@@ -21,11 +28,11 @@ export default function About() {
               eyebrow="About Swiftline"
               title={
                 <>
-                  We build the AI layer your competitors{' '}
-                  <span className="grad-text-purple">don&rsquo;t know they need yet.</span>
+                  AI before your competitors{' '}
+                  <span className="grad-text-purple">know they need it.</span>
                 </>
               }
-              description="Swiftline is a small, senior team of engineers and operators. We exist because most businesses are still running on manual playbooks while the tools to automate them are already here. We build the bridge."
+              description="Most businesses still run on manual playbooks. The tools to automate them are already here. Swiftline builds the bridge."
             />
 
             <motion.div
@@ -37,10 +44,7 @@ export default function About() {
               className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2"
             >
               {pillars.map((p) => (
-                <div
-                  key={p.label}
-                  className="ring-grad flex items-start gap-3 rounded-xl glass p-4"
-                >
+                <div key={p.label} className="ring-grad flex items-start gap-3 rounded-xl glass p-4">
                   <span className="inline-flex h-9 w-9 flex-none items-center justify-center rounded-lg bg-gradient-to-br from-accent-violet to-accent-blue">
                     <p.icon className="h-4 w-4 text-white" />
                   </span>
@@ -53,7 +57,7 @@ export default function About() {
             </motion.div>
           </div>
 
-          {/* Visual */}
+          {/* Workflow visual */}
           <motion.div
             variants={fadeUp}
             custom={1}
@@ -62,63 +66,43 @@ export default function About() {
             viewport={viewport}
             className="relative"
           >
-            <div className="absolute inset-0 -z-10 translate-y-6 rounded-[28px] bg-gradient-to-br from-accent-violet/30 via-accent-indigo/15 to-accent-blue/30 blur-3xl" />
+            <div className="absolute inset-0 -z-10 translate-y-6 rounded-[28px] bg-gradient-to-br from-accent-violet/25 via-accent-indigo/10 to-accent-blue/25 blur-3xl" />
             <div className="ring-grad relative overflow-hidden rounded-2xl glass-strong p-6">
               <div className="flex items-center justify-between">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-white/40">Swiftline core</p>
-                <span className="rounded-md border border-emerald-400/20 bg-emerald-400/10 px-2 py-0.5 text-[10px] font-medium text-emerald-300">
-                  All systems nominal
+                <p className="font-mono text-[10px] uppercase tracking-wider text-white/40">
+                  Sample workflow
+                </p>
+                <span className="inline-flex items-center gap-1.5 rounded-md border border-emerald-400/20 bg-emerald-400/10 px-2 py-0.5 text-[10px] font-medium text-emerald-300">
+                  <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+                  Running
                 </span>
               </div>
 
-              {/* Orbit visual */}
-              <div className="relative mx-auto my-6 aspect-square w-full max-w-[360px]">
-                <div className="absolute inset-0 rounded-full border border-white/5" />
-                <div className="absolute inset-6 rounded-full border border-white/5" />
-                <div className="absolute inset-14 rounded-full border border-white/5" />
-                <motion.div
-                  className="absolute inset-0"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}
-                >
-                  <span className="absolute left-1/2 top-0 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-accent-violet shadow-[0_0_18px_4px_rgba(139,92,246,0.7)]" />
-                </motion.div>
-                <motion.div
-                  className="absolute inset-6"
-                  animate={{ rotate: -360 }}
-                  transition={{ duration: 22, repeat: Infinity, ease: 'linear' }}
-                >
-                  <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 rounded-full bg-accent-cyan shadow-[0_0_14px_3px_rgba(34,211,238,0.6)]" />
-                </motion.div>
-                <motion.div
-                  className="absolute inset-14"
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 16, repeat: Infinity, ease: 'linear' }}
-                >
-                  <span className="absolute left-1/2 top-0 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-accent-blue shadow-[0_0_12px_3px_rgba(59,130,246,0.6)]" />
-                </motion.div>
-
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="display rounded-2xl bg-ink-900/80 px-5 py-3 text-center backdrop-blur">
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/40">
-                      models orchestrated
-                    </p>
-                    <p className="mt-1 text-2xl font-semibold text-white">14</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-3 gap-3 border-t border-white/5 pt-4">
-                {[
-                  { k: 'Workflows', v: '210+' },
-                  { k: 'Integrations', v: '60+' },
-                  { k: 'Uptime', v: '99.98%' },
-                ].map((s) => (
-                  <div key={s.k}>
-                    <p className="font-mono text-[10px] uppercase tracking-wider text-white/40">{s.k}</p>
-                    <p className="mt-1 text-sm font-semibold text-white">{s.v}</p>
-                  </div>
+              <ol className="mt-6 space-y-3">
+                {workflow.map((step, i) => (
+                  <motion.li
+                    key={step.label}
+                    initial={{ opacity: 0, x: -8 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.12, duration: 0.5 }}
+                    className="flex items-center gap-3"
+                  >
+                    <span className="flex h-8 w-8 flex-none items-center justify-center rounded-lg bg-gradient-to-br from-accent-violet to-accent-blue font-mono text-xs font-semibold text-white">
+                      {i + 1}
+                    </span>
+                    <div className="flex-1 rounded-lg border border-white/5 bg-white/[0.02] px-3 py-2 text-sm text-white/85">
+                      {step.label}
+                    </div>
+                  </motion.li>
                 ))}
+              </ol>
+
+              <div className="mt-6 border-t border-white/5 pt-4 text-center">
+                <p className="font-mono text-[10px] uppercase tracking-wider text-white/40">
+                  Total time
+                </p>
+                <p className="mt-1 display text-xl font-semibold text-white">Under 60 seconds</p>
               </div>
             </div>
           </motion.div>
